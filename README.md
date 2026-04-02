@@ -1,7 +1,7 @@
 # Machine Learning Classifiers
 - Course: CMP3751M – Machine Learning
 - Institution: University of Lincoln
-- Grade Received: 70%
+- Grade Received: 75%
 - Language: Python 3
 - Libraries: numpy, pandas, sklearn (evaluation only), math, collections
 - Tools: Jupyter notebook 
